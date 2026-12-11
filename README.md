@@ -1,0 +1,3 @@
+# It.is.illegal.i.dont.care.guys.in.english.there.is.this.word.i.can.sue.you.one.by.one
+16 year old children take the weed massively mitsotaki...is there weed give and take inside schools ?  facebook ban was a warning you did not take seriously...
+this is a real poorness..in pc language..you are cooked..understand? your heads are incapable at 16 years...age..and your heads will lead to jail sooner or later..
